@@ -1,9 +1,0 @@
-{
-  "name": "openroad-gt-ferrari",
-  "productName": "OpenRoad GT",
-  "version": "2.0.0",
-  "description": "OpenRoad GT - Ferrari 458 自由驾驶赛车",
-  "main": "main.js",
-  "author": "OpenRoad",
-  "license": "MIT"
-}
