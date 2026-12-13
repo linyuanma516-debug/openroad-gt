@@ -1,0 +1,12 @@
+node_modules/
+dist/
+build/
+*.zip
+*.apk
+*.jks
+android-sdk/
+android.jar
+d8.jar
+apksigner.jar
+electron-win32-x64.zip
+.DS_Store
