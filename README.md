@@ -6,10 +6,6 @@
 
 ![游戏图标](screenshots/icon.png)
 
-## 在线试玩
-
-▶️ **https://linyuanma516-debug.github.io/openroad-gt/**（部署 GitHub Pages 后自动可用）
-
 ## 下载
 
 | 平台 | 文件 | 说明 |
@@ -19,6 +15,8 @@
 | 💻 Windows | `OpenRoadGT-Windows-x64.zip` | 解压后双击 `OpenRoadGT.exe`，Win10/11 64 位 |
 
 > 下载地址见仓库 [Releases](../../releases) 页面。
+>
+> 网页版下载后直接双击 `OpenRoadGT-Web-x.x.x.html` 即可在浏览器里玩，无需联网。
 
 ## 截图
 
